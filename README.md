@@ -16,5 +16,5 @@ This repository contains beginner-friendly Python projects that I built while le
 - Quiz Game
 - Contact Book
 - Student Result System
-
+- Even OR Odd Checker
 More projects will be added as I continue learning.
