@@ -17,4 +17,11 @@ This repository contains beginner-friendly Python projects that I built while le
 - Contact Book
 - Student Result System
 - Even OR Odd Checker
+- Number Pattern Generator
+- Multiplication Table
+- Factorial Calculator
+- Sum of Total Numbers
+- ATM Simulator
+- Prime Number Checker  
+
 More projects will be added as I continue learning.
