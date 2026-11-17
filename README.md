@@ -22,6 +22,7 @@ This repository contains beginner-friendly Python projects that I built while le
 - Factorial Calculator
 - Sum of Total Numbers
 - ATM Simulator
-- Prime Number Checker  
+- Prime Number Checker 
+- Ticket Price Calculator  
 
 More projects will be added as I continue learning.
