@@ -16,9 +16,16 @@ how many Pakistani Rupees that is.
 
 ## How to Run
 
+1. Ensure you have Python installed on your machine.
+2. Clone this repository or download the script.
+3. Open your terminal or command prompt.
+4. Run the following command:
+
 ```bash
-python converter.py
+python main.py
 ```
+
+5. Choose a pattern from the menu and enter a positive number.`
 
 ## Example
 
