@@ -22,7 +22,7 @@ how many Pakistani Rupees that is.
 4. Run the following command:
 
 ```bash
-python main.py
+python USD_TO_PAK_RUPEES.py
 ```
 
 5. Choose a pattern from the menu and enter a positive number.`
