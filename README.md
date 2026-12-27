@@ -25,4 +25,4 @@ A collection of beginner-friendly Python tutorials, practice exercises, and mini
 19. Ticket Price Calculator
 20. Password Checker
 
-More projects will be added as I continue learning Python.
+More projects will be added as I continue learning Python !
