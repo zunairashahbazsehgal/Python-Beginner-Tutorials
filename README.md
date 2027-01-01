@@ -25,5 +25,6 @@ A collection of beginner-friendly Python tutorials, practice exercises, and mini
 19. Ticket Price Calculator
 20. Password Checker
 30. Shopping Bill Calculator
+31. Sentence Analyzer
 
 More projects will be added as I continue learning Python !
